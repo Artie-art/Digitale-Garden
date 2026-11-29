@@ -223,19 +223,11 @@ header {
 }
 
 /**************************
-* MARK: Footer
-**************************/
-
-footer {
-  font-size: 20px;
-}
-
-/**************************
 * MARK: Main
 **************************/
 
 main {
-  font-size: 30px;
+  font-size: 35px;
 }
 
 img {
@@ -247,6 +239,14 @@ img {
 **************************/
 
 /**************************
+* MARK: Footer
+**************************/
+
+footer {
+  font-size: 30px;
+}
+
+/**************************
 * MARK: footer met webring ...
 **************************/
 
@@ -254,12 +254,12 @@ img {
 }
 
 .webring h2 {
-  font-size: 20px;
+  font-size: 30px;
 }
 
 .webring ul {
 }
 
 .webring a {
-  font-size: 20px;
+  font-size: 30px;
 }
