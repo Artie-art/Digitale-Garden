@@ -103,3 +103,11 @@ Zondag 29 november
 Maandag 30 november
 -Probeerde ik de achtergrond van de verschillende kopjes een licht en Dark mode te geven.
 -Ook maakte ik een tweede pagina voor mijn website. Dit zal de bronnenlijst zijn.
+
+-Checkout
+Wat zijn HTML landmark role elements?
+
+Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+
+Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+Ik klik altijd op het weigeren van alle cookies.
