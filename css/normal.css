@@ -24,8 +24,16 @@ html {
   --background: light-dark(#d9c382, #322c59);
   --color: light-dark(#6d7343, #32a685);
   --border-color: light-dark(#d9a171, #91d2d9);
-  --timeline-item-2: light-dark(#d9c382, hsl(229.1, 10.6%, 30.8%));
+  --timeline-item-2: light-dark(#d9c382, hsl(229, 10%, 31%));
   --timeline-item: light-dark(#d9c382, hsl(229, 10%, 31%));
+}
+
+html:has([value="light-theme"]:checked) {
+  color-scheme: light;
+}
+
+html:has([value="dark-theme"]:checked) {
+  color-scheme: dark;
 }
 
 /**************************
