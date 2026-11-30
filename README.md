@@ -91,3 +91,15 @@ Ik voegde achtergrond images voor beide licht en donker toe.
 Donderdag 26 november
 -Ik was bezig met een andere afbeeldingen toe te voegen als background images zodat ze wat meer gelijk staan.
 -Ik vulde mijn Readme aan.
+
+Vrijdag 27 november
+-Had ik les.
+
+Zaterdag 28 november
+
+Zondag 29 november
+-Ordende ik mijn CSS code in VSCodium voor een beter overzicht.
+
+Maandag 30 november
+-Probeerde ik de achtergrond van de verschillende kopjes een licht en Dark mode te geven.
+-Ook maakte ik een tweede pagina voor mijn website. Dit zal de bronnenlijst zijn.
