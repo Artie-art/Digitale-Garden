@@ -21,6 +21,7 @@
 **************************/
 html {
   color-scheme: light dark;
+  --background-color: light-dark(#d9a171, Black);
   --background: light-dark(#d9c382, #322c59);
   --color: light-dark(#6d7343, #32a685);
   --border-color: light-dark(#d9a171, #91d2d9);
@@ -245,7 +246,7 @@ wrapper {
   background-size: auto 100%;
   background-position: center;
   background-repeat: no-repeat;
-  background-color: black;
+  background-color: var(--background-color);
 }
 
 /**************************
