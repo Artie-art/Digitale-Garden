@@ -72,10 +72,6 @@ img {
 }
 
 /**************************
-* MARK: Section ...
-**************************/
-
-/**************************
 * MARK: Algemene Styling
 **************************/
 
@@ -273,4 +269,89 @@ footer {
 
 .webring a {
   font-size: 30px;
+}
+
+/**************************
+* MARK: Formulier
+**************************/
+html {
+  height: 100%;
+  font-family: system-ui;
+  --bg-invalid: #17172d;
+  --bg-valid: green;
+  --highlight-valid: yellow;
+  --highlight-invalid: deeppink;
+}
+
+button {
+  size: 30em;
+}
+
+form {
+  max-width: 30em;
+}
+input,
+textarea {
+  font: inherit;
+  border: 1px solid var(--highlight-invalid);
+}
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  background: var(--bg-invalid);
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.2em solid blueviolet;
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+fieldset:valid {
+  background: var(--bg-valid);
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
 }
