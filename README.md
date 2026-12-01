@@ -111,3 +111,7 @@ Wat zijn heading elementen en hoe horen deze 'genest' te worden?
 
 Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
 Ik klik altijd op het weigeren van alle cookies.
+
+Dinsdag 1 December
+-Ik volgde het Practicum Formulieren (Vasilis)
+-Ik gebruikte dit om het Formulier op mijn pagina te verbeteren en te stylen.
