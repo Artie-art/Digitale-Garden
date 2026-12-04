@@ -123,4 +123,5 @@ Donderdag 3 December
 -Ik was toen ook ziek.
 
 Vrijdag 4 December
--Was ik weer beter
+-Was ik weer beter ik keek online en vroeg aan studenten en docenten wat ik had gemist.
+Ook bleek het dat op de Github versie van mijn site niet alles te zien was. Dus heb ik om hulp gevraagd aan een studenten assistent. Het bleek dat Github niet hoofdletters ziet en de images dus niet klopte. Dus heb ik al de afbeeldingen hun namen moeten aanpassen. Hierna werkte die wel, maar als ik via button op de site verwisselde van Light naar Dark dan veranderde de afbeeldingen niet. Ik dacht me te herinneren dat het wel werkte dus vroeg ik de student assistent opnieuw om hulp alleen het lukte hem niet het probleem op te lossen. Dus haalde ik een docent erbij. Sanne de docent zij dat dit nog niet mogelijk is wat ik wilde doen. Ik dacht van wel, maar misschien herinner ik het verkeerd. Iedergeval Sanne en de studenten assistent raadde me aan de code voor de buttons uit te zetten met /\* \*/ zo kan ik de code laten staan en laten zien dat ik geprobeerd heb zelfs al is het niet gelukt het werkend te krijgen met de afbeeldingen. Verder werkte de buttons wel. Ik heb ze dus uit gezet.
