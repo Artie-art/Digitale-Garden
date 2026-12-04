@@ -115,3 +115,12 @@ Ik klik altijd op het weigeren van alle cookies.
 Dinsdag 1 December
 -Ik volgde het Practicum Formulieren (Vasilis)
 -Ik gebruikte dit om het Formulier op mijn pagina te verbeteren en te stylen.
+
+Woensdag 2 December
+-Was ik er niet want ik was ziek.
+
+Donderdag 3 December
+-Ik was toen ook ziek.
+
+Vrijdag 4 December
+-Was ik weer beter

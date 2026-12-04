@@ -97,6 +97,10 @@ p {
   padding: 0;
 }
 
+label {
+  align-self: flex-start;
+}
+
 .container {
   min-height: 100vh;
   display: flex;
@@ -285,10 +289,12 @@ html {
 
 button {
   size: 30em;
+  border-color: light-dark;
 }
 
 form {
   max-width: 30em;
+  background: light-dark;
 }
 input,
 textarea {
@@ -306,6 +312,7 @@ fieldset {
   padding: 1em;
   background: var(--bg-invalid);
   margin-block-end: 1em;
+  background: light-dark;
 }
 
 legend {
