@@ -296,11 +296,13 @@ form {
   max-width: 30em;
   background: light-dark;
 }
+
 input,
 textarea {
   font: inherit;
   border: 1px solid var(--highlight-invalid);
 }
+
 label {
   display: grid;
   gap: 0.25em;
