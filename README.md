@@ -128,3 +128,12 @@ Ook bleek het dat op de Github versie van mijn site niet alles te zien was. Dus 
 
 -Ik volgde het Practicum position & dialogs
 <img src="./readme-images/Hva HWIVI-deep dive-light & dark-position & dialogs-oefening 1.png">
+
+Maandag 7 December
+-Ik werkte aan mijn Assessement
+
+-Ik deed mee aan de 2e Biweekly geek.
+
+-Ik teste mijn website met een Screenreader.
+
+-
