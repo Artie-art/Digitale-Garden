@@ -231,6 +231,10 @@ body {
   color: var(--color);
   border-color: var(--border-color);
 
+  .Uitleg-game {
+    text-align: center;
+    padding: 4em;
+  }
   /* background-position: center; */
   /* background-repeat: no-repeat; */
   /* background-attachment: fixed; */
@@ -290,6 +294,10 @@ html {
 button {
   size: 30em;
   border-color: light-dark;
+  background-color: var(--background-color);
+  margin: 3rem;
+  padding: 1rem 2rem;
+  font-size: 1rem;
 }
 
 form {
