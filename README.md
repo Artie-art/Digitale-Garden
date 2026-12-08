@@ -25,6 +25,7 @@ Maandag 16 november
 
 Dinsdag 17 november
 -Ik was bij het practicum van Light & Dark. We maakte de oefening die hoorden bij het practicum.
+Ik leerde over hoe je een website een Light & Dark mode kan geven. En dat je bepaalde elementen alleen op de Light of alleen op de Dark mode kan laten zien.
 <img src="./readme-images/Hva HWIVI-deep dive-light & dark-licht en donker én klein en groot.png">
 <img src="./readme-images/Hva HWIVI-deep dive-light & dark-2 themes oefening.png">
 <img src="./readme-images/Hva HWIVI-deep dive-light & dark-inline SVG icon.png">
@@ -54,6 +55,7 @@ Dit zijn vragen die klasgenoten me stelde over mijn website:
 - Mijn sfeer- of kernwoord(en) is/zijn: Hope
 
 -Ik volgde het practicum mooie kleuren en gradients
+-Ik leerde over kleuren pallets en hoe je ook verschillende kunt hebben voor Licht & Dark mode.
 <img src="./readme-images/Hva HWIVI-deep dive-kleur-gradients meetypen.png">
 <img src="./readme-images/Hva HWIVI-deep dive-kleur-kleur meetypen.png">
 <img src="./readme-images/Hva HWIVI-deep dive-kleur-oefening 1.png">
@@ -136,4 +138,6 @@ Maandag 7 December
 
 -Ik teste mijn website met een Screenreader.
 
--
+Dinsdag 8 December
+-Ik volgde het Parcticum toegankelijkheid (Vasilis)
+-Ik Leerde er over hoe ik een website toegankelijk kan maken voor verschillende mensen.
