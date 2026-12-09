@@ -21,12 +21,12 @@
 **************************/
 html {
   color-scheme: light dark;
-  --background-color: light-dark(#d9a171, Black);
-  --background: light-dark(#d9c382, #322c59);
-  --color: light-dark(#6d7343, #32a685);
-  --border-color: light-dark(#d9a171, #91d2d9);
-  --timeline-item-2: light-dark(#d9c382, hsl(229, 10%, 31%));
-  --timeline-item: light-dark(#d9c382, hsl(229, 10%, 31%));
+  --background-color: light-dark(#793916, Black);
+  --background: light-dark(#793916, #322c59);
+  --color: light-dark(#ffffff, #32a685);
+  --border-color: light-dark(#793916, #91d2d9);
+  --timeline-item-2: light-dark(#48291a, hsl(229, 10%, 31%));
+  --timeline-item: light-dark(#48291a, hsl(229, 10%, 31%));
 }
 
 html:has([value="light-theme"]:checked) {
@@ -231,10 +231,17 @@ body {
   color: var(--color);
   border-color: var(--border-color);
 
+  h1 {
+    padding: 1em;
+  }
+
   .Uitleg-game {
     text-align: center;
-    padding: 4em;
+    padding: 2em;
+    max-width: 40em;
+    margin: 0 auto;
   }
+
   /* background-position: center; */
   /* background-repeat: no-repeat; */
   /* background-attachment: fixed; */
@@ -246,11 +253,14 @@ wrapper {
     url("../images/Deltarune-Dreemurr-Residence-before-the-Dark-Fountain-brown-background.png"),
     url("../images/Deltarune-Kris-makes-a-Dark-Fountain-Extendeder.png")
   );
+  background-position-x: 60%;
 
   background-size: auto 100%;
-  background-position: center;
   background-repeat: no-repeat;
   background-color: var(--background-color);
+  @media (prefers-color-scheme: light) {
+    background-position-x: 40%;
+  }
 }
 
 /**************************
@@ -262,30 +272,12 @@ footer {
 }
 
 /**************************
-* MARK: footer met webring ...
-**************************/
-
-.webring {
-}
-
-.webring h2 {
-  font-size: 30px;
-}
-
-.webring ul {
-}
-
-.webring a {
-  font-size: 30px;
-}
-
-/**************************
 * MARK: Formulier
 **************************/
 html {
   height: 100%;
   font-family: system-ui;
-  --bg-invalid: #17172d;
+  --bg-invalid: var(--background-color);
   --bg-valid: green;
   --highlight-valid: yellow;
   --highlight-invalid: deeppink;
@@ -371,4 +363,22 @@ textarea {
   min-height: 10lh;
   padding: 1em;
   caret-color: var(--highlight-invalid);
+}
+
+/**************************
+* MARK: footer met webring ...
+**************************/
+
+.webring {
+}
+
+.webring h2 {
+  font-size: 30px;
+}
+
+.webring ul {
+}
+
+.webring a {
+  font-size: 30px;
 }
