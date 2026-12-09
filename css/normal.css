@@ -62,10 +62,11 @@ header {
     }
   }
   /**************************
-* MARK: footer met webring ...
+* MARK: footer naar header met webring ...
 **************************/
 
   .webring {
+    position: top;
   }
 
   .webring h2 {
@@ -280,7 +281,6 @@ body {
     padding: 2em;
     max-width: 40em;
     margin: 0 auto;
-  }
 
   /* background-position: center; */
   /* background-repeat: no-repeat; */
