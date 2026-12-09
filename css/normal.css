@@ -23,7 +23,9 @@ html {
   color-scheme: light dark;
   --background-color: light-dark(#793916, Black);
   --background: light-dark(#793916, #322c59);
-  --color: light-dark(#ffffff, #32a685);
+  --color: light-dark(#361a19, #32a685);
+  --form-color: light-dark(#ffffff, #32a685);
+
   --border-color: light-dark(#793916, #91d2d9);
   --timeline-item-2: light-dark(#48291a, hsl(229, 10%, 31%));
   --timeline-item: light-dark(#48291a, hsl(229, 10%, 31%));
@@ -287,6 +289,7 @@ button {
   size: 30em;
   border-color: light-dark;
   background-color: var(--background-color);
+  color: var(--form-color);
   margin: 3rem;
   padding: 1rem 2rem;
   font-size: 1rem;
@@ -295,6 +298,7 @@ button {
 form {
   max-width: 30em;
   background: light-dark;
+  color: var(--form-color);
 }
 
 input,
@@ -374,6 +378,7 @@ textarea {
 
 .webring h2 {
   font-size: 30px;
+  color: #ffffff;
 }
 
 .webring ul {
