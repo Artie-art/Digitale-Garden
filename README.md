@@ -141,3 +141,8 @@ Maandag 7 December
 Dinsdag 8 December
 -Ik volgde het Parcticum toegankelijkheid (Vasilis)
 -Ik Leerde er over hoe ik een website toegankelijk kan maken voor verschillende mensen.
+
+Woensdag 9 December
+-Ik werkte aan mijn site. Ik paste de kleuren van de Light mode aan om beter contrast te hebben.
+<img src="./readme-images/Hva-afbeeldingen-Licht-modus-website.png">
+<img src="./readme-images/Hva-kleuren-licht-modus-voor.png">
