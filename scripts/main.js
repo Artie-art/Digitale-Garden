@@ -1,7 +1,7 @@
-fetch(https://digitaaltuintje.nl/webring.json)
+fetch("https://digitaaltuintje.nl/webring.json")
   .then((response) => response.json())
   .then((sites) => {
-    const { dataset } = getDOMStringMap(script[data-page])
+    const { dataset } = getDOMStringMap("script[data-page]");
 
     // Find the index for the current page
     const currentIndex = findWebringIndex(
@@ -15,14 +15,20 @@ fetch(https://digitaaltuintje.nl/webring.json)
         (page) =>
           `<li><a class="${Object.keys(page)[0]}" href="${page[Object.keys(page)[0]].url}" title="Digitaal tuintje van ${page[Object.keys(page)[0]].name}"><span>${Object.keys(page)[0]}</span></a></li>`,
       )
-      .reduce((accumulator, current) => accumulator + current)
+      .reduce((accumulator, current) => accumulator + current);
+
+    // const hoofdNav = document.querySelector("header nav");
 
     document
-      .querySelector(footer)
+      .querySelector("footer")
       .insertAdjacentHTML(
-        afterbegin,
+        "afterbegin",
         `<nav class="webring"><h2>Digitaal Tuintje Webring</h2><ul>${output}</ul></nav>`,
-      )
+      );
+
+    // const tuinNav = document.querySelector("header .webring");
+
+    // hoofdNav.after(tuinNav);
   });
 
 /**
