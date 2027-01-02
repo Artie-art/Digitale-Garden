@@ -115,6 +115,30 @@ img {
 /**************************
 * MARK: Algemene Styling
 **************************/
+.klikbare-foto {
+  width: 250px;
+  cursor: pointer; /* Verandert de muis in een handje */
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.klikbare-foto:hover {
+  transform: scale(1.03); /* Kleine zoom bij het zweven met de muis */
+}
+
+/* Stijl van het pop-up scherm */
+dialog {
+  border: none;
+  border-radius: 10px;
+  padding: 25px;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Donkere waas achter het scherm */
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
 
 *,
 *::after,
@@ -282,127 +306,128 @@ body {
     max-width: 40em;
     margin: 0 auto;
 
-  /* background-position: center; */
-  /* background-repeat: no-repeat; */
-  /* background-attachment: fixed; */
-}
-
-wrapper {
-  display: block;
-  background-image: light-dark(
-    url("../images/Deltarune-Dreemurr-Residence-before-the-Dark-Fountain-brown-background.png"),
-    url("../images/Deltarune-Kris-makes-a-Dark-Fountain-Extendeder.png")
-  );
-  background-position-x: 60%;
-
-  background-size: auto 100%;
-  background-repeat: no-repeat;
-  background-color: var(--background-color);
-  @media (prefers-color-scheme: light) {
-    background-position-x: 40%;
+    /* background-position: center; */
+    /* background-repeat: no-repeat; */
+    /* background-attachment: fixed; */
   }
-}
 
-/**************************
+  wrapper {
+    display: block;
+    background-image: light-dark(
+      url("../images/Deltarune-Dreemurr-Residence-before-the-Dark-Fountain-brown-background.png"),
+      url("../images/Deltarune-Kris-makes-a-Dark-Fountain-Extendeder.png")
+    );
+    background-position-x: 60%;
+
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+    background-color: var(--background-color);
+    @media (prefers-color-scheme: light) {
+      background-position-x: 40%;
+    }
+  }
+
+  /**************************
 * MARK: Footer
 **************************/
 
-footer {
-  font-size: 30px;
-}
+  footer {
+    font-size: 30px;
+  }
 
-/**************************
+  /**************************
 * MARK: Formulier
 **************************/
-html {
-  height: 100%;
-  font-family: system-ui;
-  --bg-invalid: var(--background-color);
-  --bg-valid: green;
-  --highlight-valid: yellow;
-  --highlight-invalid: deeppink;
-}
+  html {
+    height: 100%;
+    font-family: system-ui;
+    --bg-invalid: var(--background-color);
+    --bg-valid: green;
+    --highlight-valid: yellow;
+    --highlight-invalid: deeppink;
+  }
 
-button {
-  size: 30em;
-  border-color: light-dark;
-  background-color: var(--background-color);
-  color: var(--form-color);
-  margin: 3rem;
-  padding: 1rem 2rem;
-  font-size: 1rem;
-}
+  button {
+    size: 30em;
+    border-color: light-dark;
+    background-color: var(--background-color);
+    color: var(--form-color);
+    margin: 3rem;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
 
-form {
-  max-width: 30em;
-  background: light-dark;
-  color: var(--form-color);
-}
+  form {
+    max-width: 30em;
+    background: light-dark;
+    color: var(--form-color);
+  }
 
-input,
-textarea {
-  font: inherit;
-  border: 1px solid var(--highlight-invalid);
-}
+  input,
+  textarea {
+    font: inherit;
+    border: 1px solid var(--highlight-invalid);
+  }
 
-label {
-  display: grid;
-  gap: 0.25em;
-  margin-block-end: 1em;
-}
+  label {
+    display: grid;
+    gap: 0.25em;
+    margin-block-end: 1em;
+  }
 
-fieldset {
-  border: none;
-  padding: 1em;
-  background: var(--bg-invalid);
-  margin-block-end: 1em;
-  background: light-dark;
-}
+  fieldset {
+    border: none;
+    padding: 1em;
+    background: var(--bg-invalid);
+    margin-block-end: 1em;
+    background: light-dark;
+  }
 
-legend {
-  background: inherit;
-  width: 100%;
-  margin: 0 -1em;
-  padding: 0.5em 1em 0;
-  font-weight: bold;
-}
+  legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: 0.5em 1em 0;
+    font-weight: bold;
+  }
 
-input:focus,
-textarea:focus,
-button:focus {
-  outline: 0.2em solid var(--highlight-invalid);
-  outline-offset: 0.2em;
-}
+  input:focus,
+  textarea:focus,
+  button:focus {
+    outline: 0.2em solid var(--highlight-invalid);
+    outline-offset: 0.2em;
+  }
 
-input:hover,
-textarea:hover,
-button:hover {
-  outline: 0.2em solid blueviolet;
-  outline-offset: 0.2em;
-}
+  input:hover,
+  textarea:hover,
+  button:hover {
+    outline: 0.2em solid blueviolet;
+    outline-offset: 0.2em;
+  }
 
-input:valid,
-textarea:valid {
-  border: 1px solid var(--highlight-valid);
-}
+  input:valid,
+  textarea:valid {
+    border: 1px solid var(--highlight-valid);
+  }
 
-input:valid:focus,
-textarea:valid:focus {
-  outline: 0.2em solid var(--highlight-valid);
-}
+  input:valid:focus,
+  textarea:valid:focus {
+    outline: 0.2em solid var(--highlight-valid);
+  }
 
-fieldset:valid {
-  background: var(--bg-valid);
-}
+  fieldset:valid {
+    background: var(--bg-valid);
+  }
 
-label:has(input[type="checkbox"]) {
-  display: flex;
-  align-items: baseline;
-}
+  label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: baseline;
+  }
 
-textarea {
-  field-sizing: content;
-  min-height: 10lh;
-  padding: 1em;
-  caret-color: var(--highlight-invalid);
+  textarea {
+    field-sizing: content;
+    min-height: 10lh;
+    padding: 1em;
+    caret-color: var(--highlight-invalid);
+  }
 }

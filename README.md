@@ -146,3 +146,6 @@ Woensdag 9 December
 -Ik werkte aan mijn site. Ik paste de kleuren van de Light mode aan om beter contrast te hebben.
 <img src="./readme-images/Hva-afbeeldingen-Licht-modus-website.png">
 <img src="./readme-images/Hva-kleuren-licht-modus-voor.png">
+
+Woensdag 30 December
+-Ik bekeek de website opnieuw om te kijken of de layout van de site goed is.

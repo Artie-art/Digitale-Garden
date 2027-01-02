@@ -118,3 +118,24 @@ function getPreviousSite(sites, currentIndex) {
 function getNextSite(sites, currentIndex) {
   return sites[currentIndex + 1 > sites.length - 1 ? 0 : currentIndex + 1];
 }
+
+const foto = document.getElementById("Foto-light-dark");
+const scherm = document.getElementById("uitlegScherm");
+const sluitKnop = document.getElementById("sluitKnop");
+
+// Open het scherm bij een klik op de foto
+foto.addEventListener("click", () => {
+  scherm.showModal();
+});
+
+// Sluit het scherm bij een klik op de sluitknop
+sluitKnop.addEventListener("click", () => {
+  scherm.close();
+});
+
+// Optioneel: sluit ook als je naast het scherm klikt
+scherm.addEventListener("click", (event) => {
+  if (event.target === scherm) {
+    scherm.close();
+  }
+});
